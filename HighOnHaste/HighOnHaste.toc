@@ -1,0 +1,18 @@
+## Interface: 120000, 120001, 120005
+## Title: HighOnHaste
+## Notes: Detects lust-like haste spikes and shows an animated overlay (Ace3).
+## Author: 8extralives
+## Version: 0.5.4
+## SavedVariables: HighOnHasteDB
+
+## AddonCompartmentFunc: HighOnHaste_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: HighOnHaste_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: HighOnHaste_OnAddonCompartmentLeave
+
+## IconTexture: Interface\AddOns\HighOnHaste\media\hoh_icon.tga
+
+embeds.xml
+
+MediaPresets.lua
+Main.lua
+Options.lua
